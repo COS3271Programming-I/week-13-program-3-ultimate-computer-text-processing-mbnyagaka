@@ -1,0 +1,108 @@
+import java.util.Scanner;
+
+public class UltimateComputer {
+
+    static Scanner userinput = new Scanner(System.in);
+
+    public static void main(String[] args) {
+
+        int choice = 0;
+
+        while (choice != 5) {
+            System.out.println("\n===== ULTIMATE COMPUTER MENU =====");
+            System.out.println("1. Display App");
+            System.out.println("2. Text Art App");
+            System.out.println("3. Encouragement App");
+            System.out.println("4. Oppish App");
+            System.out.println("5. Exit");
+            System.out.print("Choose an option: ");
+
+            choice = userinput.nextInt();
+            userinput.nextLine();
+
+            if (choice == 1) {
+                displayApp();
+            } else if (choice == 2) {
+                textArtApp();
+            } else if (choice == 3) {
+                encouragementApp();
+            } else if (choice == 4) {
+                oppishApp();
+            } else if (choice == 5) {
+                System.out.println("Thank you for using the Ultimate Computer!");
+            } else {
+                System.out.println("Invalid choice. Please choose 1 through 5.");
+            }
+        }
+    }
+
+    public static void displayApp() {
+        System.out.println("\n===== DISPLAY APP =====");
+        System.out.println("Favorite Saying:");
+        System.out.println("\tSuccess is built one step at a time.");
+        System.out.printf("%-20s %20s\n", "Hard Work", "Pays Off");
+        System.out.printf("%-20s %20s\n", "Focus", "Creates Results");
+        System.out.printf("%-20s %20s\n", "Practice", "Builds Skill");
+    }
+
+    public static void textArtApp() {
+        System.out.println("\n===== TEXT ART APP =====");
+        System.out.println("        /\\");
+        System.out.println("       /  \\");
+        System.out.println("      /____\\");
+        System.out.println("     /|    |\\");
+        System.out.println("    /_|____|_\\");
+        System.out.println("      |    |");
+        System.out.println("      | [] |");
+        System.out.println("      |    |");
+        System.out.println("      |____|");
+        System.out.println("     /______\\");
+        System.out.println("    /________\\");
+        System.out.println("       ||||");
+        System.out.println("       ||||");
+        System.out.println("       ||||");
+        System.out.println("      /||||\\");
+        System.out.println("     /_||||_\\");
+        System.out.println("       ****");
+        System.out.println("      ******");
+        System.out.println("     ********");
+        System.out.println("    **********");
+    }
+
+    public static void encouragementApp() {
+        System.out.println("\n===== ENCOURAGEMENT APP =====");
+        System.out.print("Enter your name: ");
+        String name = userinput.nextLine();
+
+        System.out.print("Enter something you are working on: ");
+        String goal = userinput.nextLine();
+
+        System.out.println("\nHello, " + name + "!");
+        System.out.println("Keep working hard on " + goal + ".");
+        System.out.println("You are making progress every time you try.");
+        System.out.println("Do not give up when it gets difficult.");
+        System.out.println("Small steps can lead to big success.");
+    }
+
+    public static void oppishApp() {
+        System.out.println("\n===== OPPISH APP =====");
+        System.out.print("Enter a word or sentence: ");
+        String sentence = userinput.nextLine();
+
+        String oppish = "";
+
+        for (int i = 0; i < sentence.length(); i++) {
+            char letter = sentence.charAt(i);
+
+            if (letter == 'a' || letter == 'e' || letter == 'i' || letter == 'o' || letter == 'u' ||
+                letter == 'A' || letter == 'E' || letter == 'I' || letter == 'O' || letter == 'U') {
+                oppish += letter + "opp";
+            } else {
+                oppish += letter;
+            }
+        }
+
+        System.out.println("Oppish translation:");
+        System.out.println(oppish);
+    }
+}
